@@ -42,6 +42,5 @@ module.exports = {
 
     // Path to folder to save database in. Leave it empty to save it in the same
     // folder as the source code, which is fine for development (it is gitignored).
-    // In production we recommend reading mount-encrypted-storage.example.sh.
     dataPath: ''
 };
